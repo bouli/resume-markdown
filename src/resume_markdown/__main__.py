@@ -169,8 +169,8 @@ def write_pdf(html: str, prefix: str = "resume", chrome: str = "") -> None:
     # can use TemporaryDirectory with ignore_cleanup_errors=True as a context
     # manager.
     tmpdir = tempfile.mkdtemp(prefix="resume.md_")
-    options.append(f"--crash-dumps-dir={tmpdir}")
-    options.append(f"--user-data-dir={tmpdir}")
+    #options.append(f"--crash-dumps-dir={tmpdir}")
+    #options.append(f"--user-data-dir={tmpdir}")
 
     try:
         subprocess.run(
